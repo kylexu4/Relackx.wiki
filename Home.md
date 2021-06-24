@@ -4,7 +4,7 @@ Welcome to the Snaps wiki!
 
 
 ## [MVP List](https://github.com/webbdevv/Snaps/wiki/MVP-List)
-## [Database Schema]
+## [Database Schema](https://github.com/webbdevv/Snaps/wiki/Database-Schema)
 ## Sample State
 ## Frontend Routes and Components
 ## Backend Routes
