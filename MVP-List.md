@@ -1,4 +1,5 @@
-##MVP List
+### Snaps
+Slack clone where users can create workspaces, channels, send messages, and more!
 
 ### User Authentication (07/06/21 - 07/07/21, 1 day)
 
