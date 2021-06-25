@@ -2,8 +2,9 @@
 
 ##Schema Diagram, arrows indicate belong to references
 ### Diamonds indicate join tables, rectangles indicate regular tables
-![Schema](https://cdn.discordapp.com/attachments/845320856175116288/857801811728793610/schema.png)
+![Schema](https://cdn.discordapp.com/attachments/845320856175116288/857805274696646656/schema.png)
 
+### Users
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
@@ -15,6 +16,45 @@
 |created_at|datetime|required|
 |updated_at|datetime|required|
 
+***
+
+### messages
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|||
+|id|integer|required, primary key|
+|author_id|integer|required, foreign key, indexed|
+|workspace_id|integer|required, foreign key, indexed|
+|channel_id|integer|required, foreign key, indexed|
+|created_at|datetime|required|
+|updated_at|datetime|required|
+
+***
+
+### Channels
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|id|integer|required, primary key|
+|workspace_id|integer|required, foreign key, indexed|
+|channel_id|integer|required, foreign key, indexed|
+|created_at|datetime|required|
+|updated_at|datetime|required|
+
+***
+
+### Workspace
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|id|integer|required, primary key|
+|owner_id|integer|required, foreign key, indexed|
+|channel_id|integer|required, foreign key, indexed|
+|created_at|datetime|required|
+|updated_at|datetime|required|
+
+***
+
+### workspace_users_join_table
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|id|integer|required, primary key|
+|user_id|integer|required, foreign key, indexed|
+|workspace_id|integer|required, foreign key, indexed|
