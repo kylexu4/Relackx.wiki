@@ -18,7 +18,7 @@
 
 ***
 
-### messages
+### Messages
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
