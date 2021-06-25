@@ -7,37 +7,37 @@
 ### Users
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|required, primary key|
-|email|string|required, indexed, unique|
-|first_name|string|required|
-|last_name|string|required|
-|password_digest|string|required|
-|session_token|string|required, indexed, unique|
-|created_at|datetime|required|
-|updated_at|datetime|required|
+|``id``|integer|required, primary key|
+|``email``|string|required, indexed, unique|
+|``first_name``|string|required|
+|``last_name``|string|required|
+|``password_digest``|string|required|
+|``session_token``|string|required, indexed, unique|
+|``created_at``|datetime|required|
+|``updated_at``|datetime|required|
 
 ***
 
 ### Messages
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|required, primary key|
-|author_id|integer|required, foreign key, indexed|
-|workspace_id|integer|required, foreign key, indexed|
-|channel_id|integer|required, foreign key, indexed|
-|created_at|datetime|required|
-|updated_at|datetime|required|
+|``id``|integer|required, primary key|
+|``author_id``|integer|required, foreign key, indexed|
+|``workspace_id``|integer|required, foreign key, indexed|
+|``channel_id``|integer|required, foreign key, indexed|
+|``created_at``|datetime|required|
+|``updated_at``|datetime|required|
 
 ***
 
 ### Channels
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|required, primary key|
-|workspace_id|integer|required, foreign key, indexed|
-|channel_id|integer|required, foreign key, indexed|
-|created_at|datetime|required|
-|updated_at|datetime|required|
+|``id``|integer|required, primary key|
+|``workspace_id``|integer|required, foreign key, indexed|
+|``channel_id``|integer|required, foreign key, indexed|
+|``created_at``|datetime|required|
+|``updated_at``|datetime|required|
 
 ***
 
