@@ -2,7 +2,7 @@
 
 ##Schema Diagram, arrows indicate belong to references
 ### Diamonds indicate join tables, rectangles indicate regular tables
-![Schema](https://cdn.discordapp.com/attachments/845320856175116288/857805274696646656/schema.png)
+![Schema](https://cdn.discordapp.com/attachments/845320856175116288/858098304718077962/schema.png)
 
 ### Users
 | Column Name | Date Type | Detail | 
@@ -38,6 +38,19 @@
 |``channel_id``|integer|required, foreign key, indexed|
 |``created_at``|datetime|required|
 |``updated_at``|datetime|required|
+
+***
+
+### User_channels
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|``id``|integer|required, primary key|
+|``user_id``|integer|required, foreign key, indexed|
+|``channel_id|integer|required, foreign key, indexed|
+|``channel_id``|integer|required, foreign key, indexed|
+|``created_at``|datetime|required|
+|``updated_at``|datetime|required|
+
 
 ***
 
