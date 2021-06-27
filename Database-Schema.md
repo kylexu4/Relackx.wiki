@@ -60,8 +60,8 @@
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
+|name|string|required|
 |owner_id|integer|required, foreign key, indexed|
-|channel_id|integer|required, foreign key, indexed|
 |created_at|datetime|required|
 |updated_at|datetime|required|
 
