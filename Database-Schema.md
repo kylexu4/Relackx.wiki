@@ -34,6 +34,7 @@
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |``id``|integer|required, primary key|
+|``name``|string|required|
 |``workspace_id``|integer|required, foreign key, indexed|
 |``channel_id``|integer|required, foreign key, indexed|
 |``created_at``|datetime|required|
@@ -46,7 +47,7 @@
 |-|-|-|
 |``id``|integer|required, primary key|
 |``user_id``|integer|required, foreign key, indexed|
-|``channel_id|integer|required, foreign key, indexed|
+|``channel_id``|integer|required, foreign key, indexed|
 |``channel_id``|integer|required, foreign key, indexed|
 |``created_at``|datetime|required|
 |``updated_at``|datetime|required|
