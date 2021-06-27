@@ -22,6 +22,7 @@
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |``id``|integer|required, primary key|
+|``content``|text|required|
 |``author_id``|integer|required, foreign key, indexed|
 |``workspace_id``|integer|required, foreign key, indexed|
 |``channel_id``|integer|required, foreign key, indexed|
