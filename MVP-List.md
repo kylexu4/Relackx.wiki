@@ -1,9 +1,12 @@
 ### Snaps
 Slack clone where users can create workspaces, channels, send messages, and more!
 
-### User Authentication (07/06/21 - 07/07/21, 1 day)
+
+## Hosting on Heroku (7/06/21 - 7/07/21, 1 day)
 
 ***
+
+### 1. User Authentication (07/06/21 - 07/07/21, 1 day)
 
 * Users can create an account, sign in, logout
 * Users can preview the site using a demo account
@@ -15,32 +18,23 @@ Slack clone where users can create workspaces, channels, send messages, and more
 
 ***
 
-### Channels (07/07/21 - 07/09/21, 2 days)
+### 2. Channels (07/07/21 - 07/09/21, 2 days)
 * Users will be able to create channels within workspaces they own
 * Users will be able to edit, create, and delete channels as necessary
+* Users will be able to join channels
 
 ***
 
-## Workspaces (07/09/21 - 07/10/21, 1 day)
-* Users will be able to create workspaces if they are the owner
-* Users will be able to delete workspaces
-* Users can add people to workspaces
-
-***
-
-## Messages (07/10/21 - 07/12/21, 2 days)
+## 3. Real Time Messaging (07/10/21 - 07/12/21, 2 days)
+* Websockets to implement real time messaging
 * Users will be able to create, update, and delete, messages
 * Other users will be able to see messages they have access to
 
 ***
 
-## Direct Messaging (07/12/21 - 07/14/21, 2 days)
+## 4. Direct Messaging (07/12/21 - 07/14/21, 2 days)
 * Users will be able to message others privately
 * Users will be able to send messages directly as they do inside channels
-
-***
-
-## Hosting on Heroku (7/14/21 - 7/15/21, 1 day)
 
 ***
 
@@ -58,4 +52,7 @@ Search
 
 Media
 * Users will be able to add videos/images.
+
+Workspaces
+* Users will be able to create their own workspaces
 
