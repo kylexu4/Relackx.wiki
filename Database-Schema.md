@@ -47,7 +47,7 @@
 * workspace_id references workspace table
 ***
 
-### workspaces
+### workspaces (bonus)
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
@@ -58,7 +58,7 @@
 * owner_id references user table
 ***
 
-### workspace_users_join_table
+### workspace_users_join_table (bonus)
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
