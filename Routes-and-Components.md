@@ -14,4 +14,9 @@
 * "/app/:workspaceId"
   * Access to a workspace
   * "/app/:workspaceId/channels/:channelId" (Access particular channel)
-  * 
+
+* "/app/:workspaceId/channels/:channelId
+  * Access to channel chat
+  * Channel component renders
+
+
