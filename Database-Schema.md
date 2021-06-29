@@ -4,7 +4,7 @@
 ### Diamonds indicate join tables, rectangles indicate regular tables
 ![Schema](https://cdn.discordapp.com/attachments/845320856175116288/858098304718077962/schema.png)
 
-### Users
+### users
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |``id``|integer|required, primary key|
@@ -18,7 +18,7 @@
 
 ***
 
-### Messages
+### messages
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |``id``|integer|required, primary key|
@@ -27,10 +27,12 @@
 |``channel_id``|integer|required, foreign key, indexed|
 |``created_at``|datetime|required|
 |``updated_at``|datetime|required|
+* author_id will reference the users table
+* channel_id will reference the channels table
 
 ***
 
-### Channels
+### channels
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |``id``|integer|required, primary key|
@@ -41,10 +43,11 @@
 |``description``|text|optional|
 |``created_at``|datetime|required|
 |``updated_at``|datetime|required|
-
+* owner_id references users table
+* workspace_id references workspace table
 ***
 
-### Workspace
+### workspaces
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
@@ -52,7 +55,7 @@
 |owner_id|integer|required, foreign key, indexed|
 |created_at|datetime|required|
 |updated_at|datetime|required|
-
+* owner_id references user table
 ***
 
 ### workspace_users_join_table
@@ -63,3 +66,5 @@
 |channel_id|integer|required, foreign key, indexed|
 |workspace_id|integer|required, foreign key, indexed|
 |identifier|reference|polymorphic|
+* channel_id references channels
+* workspace_id references workspaces
