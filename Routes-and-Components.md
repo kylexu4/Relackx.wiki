@@ -3,6 +3,7 @@
 ### Landing
 * root, "/"
 * sign up and login components will be modals on this page
+* Also has UI that displays the current features of the application (do this last)
 
 ### App namespace hold all routes for the slack application itself (only accessible to logged in users)
 * "/app" Hold all basic components of the app
