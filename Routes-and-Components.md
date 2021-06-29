@@ -11,12 +11,16 @@
   * Holds right panel component
   * Holds main presentational component
 
+* "/app/user/:user_id
+  * Will hold the "workspace" unless the bonus portion of workspaces is completed
+  * This will hold all information listed below inside a workspace
+
+
 * "/app/:workspaceId"
   * Access to a workspace
-  * "/app/:workspaceId/channels/:channelId" (Access particular channel)
+  * This will hold a sidebar, header, and right bar
 
 * "/app/:workspaceId/channels/:channelId
-  * Access to channel chat
-  * Channel component renders
-
+  * Access to channel chat (Channel Component)
+  * This component will be rendered on the main area of the page
 
