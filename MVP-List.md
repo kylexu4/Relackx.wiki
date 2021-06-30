@@ -6,7 +6,7 @@ Slack clone where users can create workspaces, channels, send messages, and more
 
 ***
 
-### 1. User Authentication (07/06/21 - 07/07/21, 1 day)
+### 1. User Authentication and Account Creation (07/06/21 - 07/07/21, 1 day)
 
 * Users can create an account, sign in, logout
 * Users can preview the site using a demo account
