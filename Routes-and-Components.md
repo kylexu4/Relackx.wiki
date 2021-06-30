@@ -7,10 +7,6 @@
 
 ### App namespace hold all routes for the slack application itself (only accessible to logged in users)
 
-* "/app/user/:user_id
-  * Will hold the "workspace" unless the bonus portion of workspaces is completed
-  * This will hold all information listed below inside a workspace
-
 
 * "/app/:workspaceId"
   * Access to a the application is through a workspace
@@ -24,3 +20,4 @@
   * Access to channel chat (Channel Component)
   * This component will be rendered on the main area of the page
 
+Note: I think this is short but I don't know whats missing
