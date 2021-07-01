@@ -59,7 +59,7 @@
 * owner_id references user table
 ***
 
-### workspace_users_join_table (bonus)
+### workspace_users_join_table
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
