@@ -11,6 +11,7 @@
 |``email``|string|required, indexed, unique|
 |``first_name``|string|required|
 |``last_name``|string|required|
+|``fav_color``|string|required, for FUN!|
 |``password_digest``|string|required|
 |``session_token``|string|required, indexed, unique|
 |``created_at``|datetime|required|
