@@ -1,6 +1,7 @@
-## Schema List
+# Schema List
 
-##Schema Diagram, arrows indicate belong to references
+## Schema Diagram, arrows indicate belong to references
+
 ### Diamonds indicate join tables, rectangles indicate regular tables
 ![Schema](https://cdn.discordapp.com/attachments/845320856175116288/858098304718077962/schema.png)
 
@@ -59,11 +60,11 @@
 * owner_id references user table
 ***
 
-### workspace_users_join_table
+### subscriptions
 | Column Name | Date Type | Detail | 
 |-|-|-|
 |id|integer|required, primary key|
-|user_id|integer|required, foreign key, indexed|
+|subscriber_id|integer|required, foreign key, indexed|
 |channel_id|integer|required, foreign key, indexed|
 |workspace_id|integer|required, foreign key, indexed|
 |identifier|reference|polymorphic|
