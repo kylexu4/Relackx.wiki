@@ -2,7 +2,7 @@
 Slack clone where users can create workspaces, channels, send messages, and more!
 
 
-## Hosting on Heroku (7/06/21 - 7/07/21, 1 day)
+### Hosting on Heroku (7/06/21 - 7/07/21, 1 day)
 
 ***
 
@@ -25,20 +25,24 @@ Slack clone where users can create workspaces, channels, send messages, and more
 
 ***
 
-## 3. Real Time Messaging (07/10/21 - 07/12/21, 2 days)
+### 3. Real Time Messaging (07/10/21 - 07/12/21, 2 days)
 * Websockets to implement real time messaging
 * Users will be able to create, update, and delete, messages
 * Other users will be able to see messages they have access to
-
-***
-
-## 4. Direct Messaging (07/12/21 - 07/14/21, 2 days)
+* (Bonus below here)
 * Users will be able to message others privately
 * Users will be able to send messages directly as they do inside channels
+***
+
+### 4. Workspaces (07/12/21 - 07/14/21, 2 days)
+* Users will be able to create workspaces and edit them if they are the owner. 
+* Additionally, users will be able to choose which workspace they are joining when they sign in
 
 ***
 
 ## Production README (7/15/21 - 7/16/21, 1 day)
+* List all known bugs and information
+* A list of all existing features as well as features to be implemented
 
 ***
 
