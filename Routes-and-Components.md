@@ -7,6 +7,9 @@
 
 ### App namespace hold all routes for the slack application itself (only accessible to logged in users)
 
+* "/app/select
+  * Allows users to select their workspace, only exists after the workspaces have been implemented
+  * By default, demo users will bypass this and move directly to the application
 
 * "/app/:workspaceId"
   * Access to a the application is through a workspace
@@ -14,6 +17,9 @@
   * Holds header component
   * Holds right panel component
   * Holds main presentational component
+
+* "/app/:workspaceId/channels
+  * Index for all channels for users to find available channels
 
 
 * "/app/:workspaceId/channels/:channelId
