@@ -3,7 +3,7 @@
 ### Users
 * GET /api/users/:user_id gets all information for a user
 * GET /api/direct_messages/:direct_message_id/users gets all users inside a DM
-* POST /api/users create a new user in the database
+* POST /api/users create a new user in the database. (Sign Up)
 * PATCH /api/users/:user_id edit a user in the database
 
 ### Session
